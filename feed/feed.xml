@@ -4,14 +4,21 @@
         <description><![CDATA[Eventos de la tienda de Ikea Málaga]]></description>
         <link>https://www.ikea.com/es/es/stores/events/ikea-malaga/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Mon, 30 Nov 2026 07:32:06 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 01 Dec 2026 15:25:20 GMT</lastBuildDate>
         <atom:link href="https://www.ikea.com/es/es/stores/events/ikea-malaga/" rel="self" type="application/rss+xml"/>
         <item>
-            <title><![CDATA[No title]]></title>
+            <title><![CDATA[Juega con nosotros a tu videojuego favorito 🎮]]></title>
             <description><![CDATA[<p>sábado, 21 nov 11:00-20:00 + 7 más</p><p></p>]]></description>
             <link>https://www.ikea.comundefined</link>
             <guid isPermaLink="true">https://www.ikea.comundefined</guid>
             <media:content url="https://www.ikea.com/global/assets/customer-service/store-events/event-images/es_es-20251001-1763988603272-1406.png?f=xs" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[Taller de cocina familiar: Casitas de jengibre 🎅]]></title>
+            <description><![CDATA[<p>sábado, 12 dic 10:00-11:00 + 1 más</p><p></p>]]></description>
+            <link>https://www.ikea.comundefined</link>
+            <guid isPermaLink="true">https://www.ikea.comundefined</guid>
+            <media:content url="https://www.ikea.com/global/assets/customer-service/store-events/event-images/es_es-20261201-1796108199506-3041.png?f=xs" type="image/png"/>
         </item>
     </channel>
 </rss>
