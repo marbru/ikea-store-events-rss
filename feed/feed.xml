@@ -4,7 +4,7 @@
         <description><![CDATA[Eventos de la tienda de Ikea Málaga]]></description>
         <link>https://www.ikea.com/es/es/stores/events/ikea-malaga/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sat, 12 Dec 2026 14:23:19 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 13 Dec 2026 12:50:46 GMT</lastBuildDate>
         <atom:link href="https://www.ikea.com/es/es/stores/events/ikea-malaga/" rel="self" type="application/rss+xml"/>
         <item>
             <title><![CDATA[Juega con nosotros a tu videojuego favorito 🎮]]></title>
@@ -19,13 +19,6 @@
             <link>https://www.ikea.comundefined</link>
             <guid isPermaLink="true">https://www.ikea.comundefined</guid>
             <media:content url="https://www.ikea.com/global/assets/customer-service/store-events/event-images/es_es-20261204-1796394981690-4115.png?f=xs" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[IKEA Festival: El Precio Exacto de la Navidad 🎁]]></title>
-            <description><![CDATA[<p>viernes, 11 dic 17:30-18:00 + 2 más</p><p></p>]]></description>
-            <link>https://www.ikea.comundefined</link>
-            <guid isPermaLink="true">https://www.ikea.comundefined</guid>
-            <media:content url="https://www.ikea.com/global/assets/customer-service/store-events/event-images/es_es-20261207-1796640958642-6110.png?f=xs" type="image/png"/>
         </item>
         <item>
             <title><![CDATA[Gran Subasta del Mercado Circular 🛒]]></title>
