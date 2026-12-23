@@ -4,7 +4,7 @@
         <description><![CDATA[Eventos de la tienda de Ikea Málaga]]></description>
         <link>https://www.ikea.com/es/es/stores/events/ikea-malaga/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Tue, 22 Dec 2026 06:15:08 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 23 Dec 2026 05:36:14 GMT</lastBuildDate>
         <atom:link href="https://www.ikea.com/es/es/stores/events/ikea-malaga/" rel="self" type="application/rss+xml"/>
         <item>
             <title><![CDATA[Juega con nosotros a tu videojuego favorito 🎮]]></title>
@@ -12,6 +12,13 @@
             <link>https://www.ikea.comundefined</link>
             <guid isPermaLink="true">https://www.ikea.comundefined</guid>
             <media:content url="https://www.ikea.com/global/assets/customer-service/store-events/event-images/es_es-20251001-1763988603272-1406.png?f=xs" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[Taller de cocina familiar: Menú navideño 🎁]]></title>
+            <description><![CDATA[<p>martes, 29 dic 10:00-11:00 + 1 más</p><p></p>]]></description>
+            <link>https://www.ikea.comundefined</link>
+            <guid isPermaLink="true">https://www.ikea.comundefined</guid>
+            <media:content url="https://www.ikea.com/global/assets/customer-service/store-events/event-images/es_es-20251103-1764751569946-4502.png?f=xs" type="image/png"/>
         </item>
     </channel>
 </rss>
